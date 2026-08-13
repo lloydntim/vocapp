@@ -39,5 +39,12 @@ coverage/
 CLAUDE.md
 **/CLAUDE.md
 
+# Local security-remediation workflow (contains pre-fix findings)
+.claude/skills/harden-api-authorization/
+
 # Personal reference docs (not project documentation)
-docs/
+docs/*
+!docs/api.md
+!docs/architecture.md
+!docs/adr/
+!docs/adr/*.md
